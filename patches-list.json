@@ -1,6 +1,6 @@
 {
   "NOTE": "Do NOT manually edit this file. This file is automatically updated when semantic release (release.yml) runs. Manually editing this file can break your releases and break third party tools that use this file.",
-  "version": "3.12.0",
+  "version": "3.13.1",
   "patches": [
     {
       "name": "Add ability to copy media link",
@@ -6730,6 +6730,35 @@
     {
       "name": "Unlock developer options",
       "description": "Unlocks developer option by long pressing home icon",
+      "default": true,
+      "category": null,
+      "compatiblePackages": [
+        {
+          "packageName": "com.instagram.android",
+          "name": "Instagram",
+          "description": null,
+          "apkFileType": "APKM",
+          "appIconColor": "#FC483C",
+          "signatures": null,
+          "formFactor": "MOBILE",
+          "targets": [
+            {
+              "version": "456.0.0.53.78",
+              "versionCodes": {
+                "ARM64_V8A": 386214534
+              },
+              "isExperimental": false,
+              "minSdk": 28,
+              "description": null
+            }
+          ]
+        }
+      ],
+      "options": []
+    },
+    {
+      "name": "Unlock teen app icons",
+      "description": "Unlocks the teen account app icons (flame, floral, kpop, metal, neon and slime). Tap the Instagram logo at the top of the feed to pick one.",
       "default": true,
       "category": null,
       "compatiblePackages": [
